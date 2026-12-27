@@ -279,6 +279,7 @@ button{font:inherit;color:inherit}
 .window-thumb span{font-size:12px;font-weight:650}
 .window-thumb.is-active::after{position:absolute;right:10px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--green);content:"";box-shadow:0 0 0 4px rgba(100,223,145,.12)}
 .windows-cta{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:26px;padding-top:24px;border-top:1px solid var(--navy-line)}
+.release-actions{display:flex;flex-wrap:wrap;gap:12px}
 .windows-cta>span{color:var(--dark-muted);font-size:12px}
 
 .models{overflow:hidden;background:linear-gradient(180deg,var(--surface),var(--canvas-mint))}

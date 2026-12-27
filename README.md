@@ -1,4 +1,4 @@
-# NexcoreWork 官网
+# NexCode 官网
 
 零依赖静态官网，展示 NexcoreWork 的本地优先架构、可核验执行过程、免费模型Auto、工具与知识能力。
 
@@ -14,7 +14,7 @@ python -m http.server 8096
 
 ## 下载
 
-Windows 与 Android 官网按钮分别指向 GitHub Release `v2.5.9` 的安装资产，下载后可用 `downloads/SHA256SUMS.txt` 核对。
+Windows x64 的安装包和免安装版提供于 GitHub Release `v3.0.0`。Android 使用 `v2.5.9`，站内 APK 路径继续供配对二维码使用。下载后可用 `downloads/SHA256SUMS.txt` 核对。
 
 ## Android 页面
 
